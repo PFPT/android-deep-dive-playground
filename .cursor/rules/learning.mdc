@@ -28,3 +28,7 @@ alwaysApply: true
 - 哪一段要回到 Android Studio 核对，不能当成已验证事实
 
 不要给每一行代码配一句中文翻译。
+
+## 分支
+
+破坏性改动只留在 `lab/<topic>`。`main` 必须能通过 `./gradlew :app:assembleDebug`。合并回 `main` 之前删掉临时试错文件，把结论写进 `docs/notes/<topic>.md`。

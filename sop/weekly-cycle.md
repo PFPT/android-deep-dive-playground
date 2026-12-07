@@ -20,6 +20,6 @@ Cursor 负责拆解、出题、梳理链路和起草骨架。Android Studio 负�
 
 用 [04-review-quiz.md](../prompts/04-review-quiz.md) 出 3～5 个边界问题，自己作答后再点评。
 
-用几句话写下核心机制、关键取舍、易踩坑，存进 `notes/`。笔记从 [notes/_template.md](../notes/_template.md) 复制。实验代码放在 `experiments/<专题>/`。
+用几句话写下核心机制、关键取舍、易踩坑，存进 `docs/notes/<topic>.md`。笔记从 [docs/notes/_template.md](../docs/notes/_template.md) 复制。实验代码放在 `labs/<topic>/`，并在 `LabCatalog.entries` 注册。分支节奏见 [docs/git-workflow.md](../docs/git-workflow.md)。
 
 关键代码用中文注释标出看不出来的取舍和边界，不逐行翻译。
